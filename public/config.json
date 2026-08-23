@@ -84,13 +84,6 @@
   ],
 
   "nav": {
-    "links": [
-      { "label": "Home", "href": "#hero" },
-      { "label": "Services", "href": "#services" },
-      { "label": "Work", "href": "#work" },
-      { "label": "Reviews", "href": "#reviews" },
-      { "label": "Contact", "href": "#contact" }
-    ],
     "cta": { "label": "Get a quote", "href": "#contact" }
   },
 
@@ -216,12 +209,30 @@
     "address": "482 Ridgeline Ave, Millbrook",
     "hours": "Mon–Sat, 7am–7pm · 24/7 storm response",
     "formFields": [
-      { "label": "Full name", "type": "text", "placeholder": "Jane Homeowner" },
-      { "label": "Phone", "type": "tel", "placeholder": "(555) 555-5555" },
-      { "label": "Email", "type": "email", "placeholder": "jane@email.com" },
-      { "label": "What do you need?", "type": "textarea", "placeholder": "Tell us about your roof..." }
+      { "name": "name", "label": "Full name", "type": "text", "placeholder": "Jane Homeowner" },
+      { "name": "phone", "label": "Phone", "type": "tel", "placeholder": "(555) 555-5555" },
+      { "name": "email", "label": "Email", "type": "email", "placeholder": "jane@email.com" }
     ],
-    "submitLabel": "Send Request"
+    "submitLabel": "Send Request",
+    "wizard": {
+      "steps": [
+        {
+          "question": "What type of roof are we talking about?",
+          "field": "roofType",
+          "options": ["Residential", "Commercial"]
+        },
+        {
+          "question": "What's going on with it?",
+          "field": "issue",
+          "options": ["Leak or repair", "Full replacement", "Storm damage", "Just need an inspection"]
+        },
+        {
+          "question": "How soon do you need this handled?",
+          "field": "urgency",
+          "options": ["ASAP — it's urgent", "Within the next month", "Just getting quotes"]
+        }
+      ]
+    }
   },
 
   "footer": {
@@ -236,9 +247,7 @@
       {
         "title": "Company",
         "links": [
-          { "label": "Home", "href": "#hero" },
           { "label": "Services", "href": "#services" },
-          { "label": "Our work", "href": "#work" },
           { "label": "Reviews", "href": "#reviews" },
           { "label": "Free estimate", "href": "#contact" }
         ]
@@ -247,8 +256,7 @@
         "title": "Contact",
         "links": [
           { "label": "Call us", "href": "tel:+15550192837" },
-          { "label": "Email us", "href": "mailto:quotes@roofferro.com" },
-          { "label": "Careers", "href": "#" }
+          { "label": "Email us", "href": "mailto:quotes@roofferro.com" }
         ]
       }
     ],

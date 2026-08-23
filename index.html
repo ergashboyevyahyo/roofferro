@@ -20,12 +20,10 @@
 <nav class="nav" id="nav">
   <div class="wrap nav-inner">
     <a class="nav-brand" id="nav-brand" href="#hero"></a>
-    <ul class="nav-pill" id="nav-links"><span class="nav-pill-indicator" id="nav-indicator"></span></ul>
     <div class="nav-actions">
       <a class="nav-phone" id="nav-phone"></a>
       <a class="btn btn-orange" id="nav-cta"></a>
     </div>
-    <button class="nav-burger" id="nav-burger" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button>
   </div>
 </nav>
 
@@ -116,9 +114,14 @@
     </div>
     <div class="contact-grid">
       <div class="contact-info" id="contact-info"></div>
-      <form class="card" id="contact-form">
-        <div id="contact-form-fields"></div>
-        <button type="submit" class="btn btn-orange btn-lg" id="contact-submit"></button>
+      <form class="card wizard" id="contact-form" novalidate>
+        <div class="wizard-progress"><div class="wizard-progress-bar" id="wizard-progress-bar"></div></div>
+        <p class="wizard-step-count" id="wizard-step-count"></p>
+        <div id="wizard-steps"></div>
+        <div class="wizard-nav">
+          <button type="button" class="btn btn-pill-light" id="wizard-back">Back</button>
+          <button type="button" class="btn btn-orange btn-lg" id="wizard-next"></button>
+        </div>
         <p class="form-reassurance">No obligation. No pressure. Just honest numbers.</p>
       </form>
     </div>
