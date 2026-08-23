@@ -1,0 +1,264 @@
+{
+  "site": {
+    "name": "Rooferro",
+    "tagline": "Roofs built right.",
+    "favicon": "🏠",
+    "language": "en",
+    "phone": "(555) 019-2837",
+    "phoneHref": "tel:+15550192837"
+  },
+
+  "colors": {
+    "canvas": "#f2efe9",
+    "surface": "#e9e4da",
+    "surfaceWarm": "#e9e4da",
+    "asphalt": "#1c1e22",
+    "slate": "#343a42",
+    "ink": "#23262b",
+    "muted": "#52565d",
+    "hazard": "#ff5a1f",
+    "hazardDark": "#e2450f",
+    "hazardText": "#b43807",
+    "patina": "#4f7c74",
+    "pillDarkBg": "#1c1e22",
+    "pillDarkText": "#f2efe9",
+    "pillLightBg": "#e9e4da",
+    "pillLightText": "#23262b",
+    "whiteout": "#ffffff",
+    "border": "rgba(28,30,34,0.12)"
+  },
+
+  "fonts": {
+    "control": "'IBM Plex Sans', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif",
+    "controlTnt": "'Big Shoulders Display', ui-sans-serif, system-ui, sans-serif",
+    "mono": "'IBM Plex Mono', ui-monospace, SFMono-Regular, 'Courier New', monospace"
+  },
+
+  "typeScale": {
+    "caption": { "size": "12px", "lineHeight": 1.5 },
+    "body": { "size": "16px", "lineHeight": 1.55 },
+    "subheading": { "size": "20px", "lineHeight": 1.4 },
+    "heading": { "size": "38px", "lineHeight": 1.05 },
+    "headingLg": { "size": "78px", "lineHeight": 0.98 }
+  },
+
+  "spacing": {
+    "4": "4px", "8": "8px", "12": "12px", "16": "16px", "20": "20px",
+    "24": "24px", "32": "32px", "48": "48px", "52": "52px", "64": "64px",
+    "80": "80px", "120": "120px"
+  },
+
+  "radius": {
+    "cards": "6px",
+    "pills": "4px",
+    "images": "6px",
+    "inputs": "3px",
+    "buttons": "0px",
+    "notch": "11px"
+  },
+
+  "layout": {
+    "maxWidth": "1180px",
+    "sectionGap": "48px",
+    "cardPadding": "24px",
+    "elementGap": "8px"
+  },
+
+  "images": {
+    "heroMain": "https://images.unsplash.com/photo-1635424709845-3a85ad5e1f5e?q=80&w=2400&auto=format&fit=crop",
+    "ctaBackground": "https://images.unsplash.com/photo-1449844908441-8829872d2607?q=80&w=2000&auto=format&fit=crop",
+    "gallery": [
+      { "src": "https://images.unsplash.com/photo-1755114203680-d39d95efa82c?q=80&w=1200&auto=format&fit=crop", "caption": "Full Roof Replacement", "meta": "Millbrook · Residential re-roof" },
+      { "src": "https://images.unsplash.com/photo-1480074568708-e7b720bb3f09?q=80&w=1200&auto=format&fit=crop" },
+      { "src": "https://images.unsplash.com/photo-1633759593085-1eaeb724fc88?q=80&w=1200&auto=format&fit=crop" },
+      { "src": "https://images.unsplash.com/photo-1643509867448-57001e0c333d?q=80&w=1200&auto=format&fit=crop" },
+      { "src": "https://images.unsplash.com/photo-1681049400158-0ff6249ac315?q=80&w=1200&auto=format&fit=crop" }
+    ]
+  },
+
+  "trustStrip": [
+    "Licensed & Fully Insured",
+    "500+ Local Roofs Completed",
+    "Free Same-Week Estimates",
+    "24/7 Storm Response"
+  ],
+
+  "nav": {
+    "links": [
+      { "label": "Home", "href": "#hero" },
+      { "label": "Services", "href": "#services" },
+      { "label": "Work", "href": "#work" },
+      { "label": "Reviews", "href": "#reviews" },
+      { "label": "Contact", "href": "#contact" }
+    ],
+    "cta": { "label": "Get a quote", "href": "#contact" }
+  },
+
+  "hero": {
+    "badge": "LICENSED · INSURED · 6-IN-12 STD PITCH",
+    "headlineLine1": "ROOFS THAT",
+    "headlineLine2": "DON'T ",
+    "headlineAccent": "QUIT.",
+    "subtitle": "Local, licensed roofers giving Millbrook homeowners honest inspections, straight answers, and roofs that hold up — with a written estimate before you commit to anything.",
+    "lead": "Every job runs on one standard:",
+    "leadBold": "measured twice, installed once,",
+    "leadRest": "with materials rated for the weather this roof will actually see.",
+    "primaryCta": { "label": "Get a Free Quote", "href": "#contact" },
+    "secondaryCta": { "label": "Call (555) 019-2837", "href": "tel:+15550192837" }
+  },
+
+  "services": {
+    "eyebrow": "What We Install",
+    "title": "Every Roof System, Done Right",
+    "subtitle": "Every project runs on upfront pricing and a crew that treats your home like their own — no subcontractors, no surprises.",
+    "trustPoints": [
+      "Licensed & fully insured on every job",
+      "Lifetime workmanship warranty",
+      "Written estimate before any work starts"
+    ],
+    "items": [
+      {
+        "icon": "home",
+        "title": "Residential Roofing",
+        "description": "Complete tear-offs and new installs, built for the weather this roof will actually see, backed by a workmanship warranty that outlasts the sales pitch."
+      },
+      {
+        "icon": "building",
+        "title": "Commercial Roofing",
+        "description": "Flat, TPO, and metal systems installed on a schedule that respects your business — minimal downtime, built to last."
+      },
+      {
+        "icon": "storm",
+        "title": "Storm & Emergency Repair",
+        "description": "Leak today, patched today when we can. We document every bit of damage and deal directly with your insurance adjuster."
+      },
+      {
+        "icon": "gutter",
+        "title": "Gutter & Drainage",
+        "description": "Seamless gutters and drainage that move water away from your roofline and foundation instead of pooling against it."
+      },
+      {
+        "icon": "search",
+        "title": "Free Roof Inspections",
+        "description": "A full drone inspection and photo report before you spend a dime, so you know exactly what's wrong and what it costs to fix."
+      }
+    ]
+  },
+
+  "stats": [
+    { "icon": "home", "value": "1500+", "label": "Roofs Completed" },
+    { "icon": "user", "value": "900+", "label": "Happy Homeowners" },
+    { "icon": "star", "value": "98%", "label": "Would Hire Again" },
+    { "icon": "award", "value": "15", "label": "Years In Business" }
+  ],
+
+  "work": {
+    "eyebrow": "Recent Tear-Offs",
+    "title": "Real Roofs. Real Results.",
+    "seeAll": { "label": "See All Projects", "href": "#contact" }
+  },
+
+  "testimonials": {
+    "eyebrow": "From the Neighborhood",
+    "title": "What People Say After We Leave",
+    "items": [
+      {
+        "quote": "Rooferro replaced our whole roof after severe storm damage and took care of all insurance paperwork. Their team was punctual, respectful, and kept the site spotless daily. Months later, everything remains solid.",
+        "name": "Taiman David",
+        "location": "Millbrook, TX",
+        "date": "July 26, 2026"
+      },
+      {
+        "quote": "They handled our roof repair from start to finish, even managed all the insurance details. The crew showed up right on schedule and left the property spotless. I didn't lift a finger.",
+        "name": "Sarah Whitfield",
+        "location": "Cedar Park, TX",
+        "date": "July 18, 2026"
+      },
+      {
+        "quote": "From the first estimate to the final walkthrough, Rooferro was transparent about cost and timeline. No surprises, no upselling, just a solid new roof installed exactly as promised.",
+        "name": "Marcus Alderly",
+        "location": "Brookhaven, TX",
+        "date": "June 30, 2026"
+      },
+      {
+        "quote": "Our roof started leaking during a Tuesday storm and they had someone out by Wednesday morning. Tarped it same-day, then came back the following week to finish the repair properly.",
+        "name": "Renee Castillo",
+        "location": "Millbrook, TX",
+        "date": "June 12, 2026"
+      },
+      {
+        "quote": "Got three quotes before calling Rooferro. Theirs was the only one that walked me through the actual inspection photos instead of just handing me a number. Went with them and don't regret it.",
+        "name": "James Okafor",
+        "location": "Cedar Park, TX",
+        "date": "May 28, 2026"
+      },
+      {
+        "quote": "Commercial flat roof on our warehouse was patched wrong twice by two other companies before we found Rooferro. Dry ever since. Wish we'd called them first.",
+        "name": "Denise Park",
+        "location": "Brookhaven, TX",
+        "date": "May 9, 2026"
+      }
+    ]
+  },
+
+  "cta": {
+    "headline": "Got a leak?",
+    "headlineAccent": "We'll stop it today.",
+    "subtitle": "Free, no-pressure estimates. Most repairs scheduled within 48 hours.",
+    "primaryCta": { "label": "Request a Free Estimate", "href": "#contact" }
+  },
+
+  "contact": {
+    "eyebrow": "Get a Quote",
+    "title": "Tell Us About Your Roof",
+    "subtitle": "A real person calls you back within one business day — usually much sooner.",
+    "phone": "(555) 019-2837",
+    "email": "quotes@rooferro.com",
+    "address": "482 Ridgeline Ave, Millbrook",
+    "hours": "Mon–Sat, 7am–7pm · 24/7 storm response",
+    "formFields": [
+      { "label": "Full name", "type": "text", "placeholder": "Jane Homeowner" },
+      { "label": "Phone", "type": "tel", "placeholder": "(555) 555-5555" },
+      { "label": "Email", "type": "email", "placeholder": "jane@email.com" },
+      { "label": "What do you need?", "type": "textarea", "placeholder": "Tell us about your roof..." }
+    ],
+    "submitLabel": "Send Request"
+  },
+
+  "footer": {
+    "description": "Licensed roofing contractor serving the greater Millbrook region since 2007. Local crews, no subcontractors.",
+    "address": "482 Ridgeline Ave, Millbrook",
+    "license": "License #RC-118820",
+    "cta": { "label": "Get a Free Quote", "href": "#contact" },
+    "hoursTitle": "Hours",
+    "hours": ["Mon–Fri : 7am–5pm", "Saturday : 7am–5pm", "Sunday : off"],
+    "hoursNote": "24/7 storm response",
+    "linkColumns": [
+      {
+        "title": "Company",
+        "links": [
+          { "label": "Home", "href": "#hero" },
+          { "label": "Services", "href": "#services" },
+          { "label": "Our work", "href": "#work" },
+          { "label": "Reviews", "href": "#reviews" },
+          { "label": "Free estimate", "href": "#contact" }
+        ]
+      },
+      {
+        "title": "Contact",
+        "links": [
+          { "label": "Call us", "href": "tel:+15550192837" },
+          { "label": "Email us", "href": "mailto:quotes@rooferro.com" },
+          { "label": "Careers", "href": "#" }
+        ]
+      }
+    ],
+    "legal": "© 2026 Rooferro. All rights reserved. License #RC-118820.",
+    "bottomLinks": [
+      { "label": "Privacy Policy", "href": "#" },
+      { "label": "Terms of Service", "href": "#" },
+      { "label": "Security", "href": "#" },
+      { "label": "Cookies", "href": "#" }
+    ]
+  }
+}
