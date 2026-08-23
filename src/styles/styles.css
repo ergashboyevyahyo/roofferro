@@ -216,6 +216,38 @@ a { color: inherit; text-decoration: none; }
   clip-path: polygon(6px 0, 100% 0, 100% calc(100% - 6px), calc(100% - 6px) 100%, 0 100%, 0 6px);
 }
 .nav-brand-mark svg { width: 16px; height: 16px; }
+.nav-pill {
+  display: none;
+  position: relative;
+  align-items: center;
+  gap: 4px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-bottom: 1px solid var(--color-border);
+}
+.nav-pill-indicator {
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  height: 2px;
+  background: var(--color-hazard);
+  transition: transform 0.35s cubic-bezier(0.65, 0, 0.35, 1), width 0.35s cubic-bezier(0.65, 0, 0.35, 1);
+  z-index: 0;
+}
+.nav-pill li { display: flex; position: relative; z-index: 1; }
+.nav-pill a {
+  display: block;
+  padding: 9px 18px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+  transition: color 0.25s ease;
+}
+.nav-pill li.active a { color: var(--color-ink); }
+.nav-pill a:hover { color: var(--color-ink); }
 .nav-actions { display: flex; align-items: center; gap: var(--spacing-20); }
 .nav-phone {
   display: none;
@@ -225,7 +257,49 @@ a { color: inherit; text-decoration: none; }
   color: var(--color-ink);
 }
 .nav-phone:hover { color: var(--color-hazard-text); }
-@media (min-width: 640px) { .nav-phone { display: inline-flex; } }
+@media (min-width: 1040px) { .nav-phone { display: inline-flex; } }
+.nav-burger {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  width: 40px;
+  height: 40px;
+  border: 1px solid var(--color-border);
+  background: var(--color-whiteout);
+  align-items: center;
+  cursor: pointer;
+}
+.nav-burger span { width: 16px; height: 2px; background: var(--color-ink); transition: transform 0.25s ease, opacity 0.25s ease; }
+.nav-burger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+.nav-burger.open span:nth-child(2) { opacity: 0; }
+.nav-burger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+@media (min-width: 860px) {
+  .nav-pill { display: flex; }
+  .nav-burger { display: none; }
+}
+@media (max-width: 859px) {
+  .nav-pill {
+    display: flex;
+    position: absolute;
+    top: calc(100% + 8px);
+    left: var(--spacing-24);
+    right: var(--spacing-24);
+    flex-direction: column;
+    align-items: stretch;
+    background: var(--color-whiteout);
+    box-shadow: 0 16px 40px rgba(21, 22, 26, 0.12);
+    padding: 10px;
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(-8px);
+    transition: opacity 0.25s ease, transform 0.25s ease;
+  }
+  .nav-pill.open { opacity: 1; pointer-events: auto; transform: translateY(0); }
+  .nav-pill a { text-align: center; padding: 12px; }
+  .nav-pill-indicator { display: none; }
+}
 
 /* ---------- Hero ---------- */
 .hero {
@@ -300,8 +374,7 @@ a { color: inherit; text-decoration: none; }
   .mobile-call-bar { display: flex; }
   body { padding-bottom: 84px; }
   /* Mobile already gets a CTA via the fixed call bar below, so drop the
-     redundant nav button and hero badge/buttons to cut clutter. */
-  #nav-cta { display: none; }
+     hero badge/buttons to cut clutter. */
   .hero-badge,
   .hero-cta-row { display: none; }
 }

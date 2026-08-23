@@ -41,7 +41,7 @@ function setupNavScrollState() {
 function setupHeroAnimation() {
   const tl = gsap.timeline({ defaults: { ease: 'power3.out' } });
 
-  tl.from('.nav-brand, .nav-phone, #nav-cta', {
+  tl.from('.nav-brand, .nav-pill li, .nav-phone', {
     y: -16,
     opacity: 0,
     duration: 0.6,
