@@ -1,6 +1,6 @@
 {
   "site": {
-    "name": "Rooferro",
+    "name": "Roofferro",
     "tagline": "Roofs built right.",
     "favicon": "🏠",
     "language": "en",
@@ -163,7 +163,7 @@
     "title": "What People Say After We Leave",
     "items": [
       {
-        "quote": "Rooferro replaced our whole roof after severe storm damage and took care of all insurance paperwork. Their team was punctual, respectful, and kept the site spotless daily. Months later, everything remains solid.",
+        "quote": "Roofferro replaced our whole roof after severe storm damage and took care of all insurance paperwork. Their team was punctual, respectful, and kept the site spotless daily. Months later, everything remains solid.",
         "name": "Taiman David",
         "location": "Millbrook, TX",
         "date": "July 26, 2026"
@@ -175,7 +175,7 @@
         "date": "July 18, 2026"
       },
       {
-        "quote": "From the first estimate to the final walkthrough, Rooferro was transparent about cost and timeline. No surprises, no upselling, just a solid new roof installed exactly as promised.",
+        "quote": "From the first estimate to the final walkthrough, Roofferro was transparent about cost and timeline. No surprises, no upselling, just a solid new roof installed exactly as promised.",
         "name": "Marcus Alderly",
         "location": "Brookhaven, TX",
         "date": "June 30, 2026"
@@ -187,13 +187,13 @@
         "date": "June 12, 2026"
       },
       {
-        "quote": "Got three quotes before calling Rooferro. Theirs was the only one that walked me through the actual inspection photos instead of just handing me a number. Went with them and don't regret it.",
+        "quote": "Got three quotes before calling Roofferro. Theirs was the only one that walked me through the actual inspection photos instead of just handing me a number. Went with them and don't regret it.",
         "name": "James Okafor",
         "location": "Cedar Park, TX",
         "date": "May 28, 2026"
       },
       {
-        "quote": "Commercial flat roof on our warehouse was patched wrong twice by two other companies before we found Rooferro. Dry ever since. Wish we'd called them first.",
+        "quote": "Commercial flat roof on our warehouse was patched wrong twice by two other companies before we found Roofferro. Dry ever since. Wish we'd called them first.",
         "name": "Denise Park",
         "location": "Brookhaven, TX",
         "date": "May 9, 2026"
@@ -213,7 +213,7 @@
     "title": "Tell Us About Your Roof",
     "subtitle": "A real person calls you back within one business day — usually much sooner.",
     "phone": "(555) 019-2837",
-    "email": "quotes@rooferro.com",
+    "email": "quotes@roofferro.com",
     "address": "482 Ridgeline Ave, Millbrook",
     "hours": "Mon–Sat, 7am–7pm · 24/7 storm response",
     "formFields": [
@@ -248,12 +248,12 @@
         "title": "Contact",
         "links": [
           { "label": "Call us", "href": "tel:+15550192837" },
-          { "label": "Email us", "href": "mailto:quotes@rooferro.com" },
+          { "label": "Email us", "href": "mailto:quotes@roofferro.com" },
           { "label": "Careers", "href": "#" }
         ]
       }
     ],
-    "legal": "© 2026 Rooferro. All rights reserved. License #RC-118820.",
+    "legal": "© 2026 Roofferro. All rights reserved. License #RC-118820.",
     "bottomLinks": [
       { "label": "Privacy Policy", "href": "#" },
       { "label": "Terms of Service", "href": "#" },

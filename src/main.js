@@ -1,4 +1,4 @@
-// Rooferro — renders the whole page from config.json so content/style stays editable in one place.
+// Roofferro — renders the whole page from config.json so content/style stays editable in one place.
 import './styles/styles.css';
 
 import { applyTokens } from './lib/tokens.js';

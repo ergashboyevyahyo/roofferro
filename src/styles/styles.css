@@ -1,4 +1,4 @@
-/* Rooferro — built from the trade's own material vocabulary: shingle courses,
+/* Roofferro — built from the trade's own material vocabulary: shingle courses,
    roof pitch, spec-sheet mono labels, safety-orange jobsite color. */
 
 :root {
@@ -371,6 +371,11 @@ a { color: inherit; text-decoration: none; }
 @media (max-width: 859px) {
   .mobile-call-bar { display: flex; }
   body { padding-bottom: 84px; }
+  /* Mobile already gets a CTA via the fixed call bar below, so drop the
+     redundant nav button and hero badge/buttons to cut clutter. */
+  #nav-cta { display: none; }
+  .hero-badge,
+  .hero-cta-row { display: none; }
 }
 
 .section.hero-intro { padding-top: var(--spacing-64); padding-bottom: 0; }
